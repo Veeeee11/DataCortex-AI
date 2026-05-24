@@ -1,8 +1,5 @@
 # 🧠 DataCortex-AI: Autonomous Data Science OS
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
-[![Enterprise Ready](https://img.shields.io/badge/Safety-Enterprise--Grade-green.svg)](#-enterprise-safety--transparency)
 
 **DataCortex-AI** is a high-performance, agentic operating system for the automated data science lifecycle. It orchestrates specialized AI agents to handle the complexity of data ingestion, exploratory analysis, recursive modeling, and executive synthesis within secure, isolated execution environments.
 
@@ -66,26 +63,6 @@ The system is rigorously validated against complex datasets, consistently achiev
 | **HR Analytics** | Classification | F1-Score | **0.9142** | ★★★★☆ |
 | **Airline Satisfaction**| Classification | Accuracy | **0.9450** | ★★★★★ |
 | **Global Housing** | Regression | R² | **1.0000** | ★★★★★ |
-
----
-
-## 🚀 Getting Started
-
-### Installation
-```bash
-# Clone the enterprise-ready repository
-git clone https://github.com/PratikCreates/DataCortex-AI.git
-cd DataCortex-AI
-
-# Install core package
-pip install -e .
-```
-
-### Quick Run
-```bash
-# Launch the API Gateway & Dashboard
-python -m src.api.gateway
-```
 
 ---
 
