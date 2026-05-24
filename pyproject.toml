@@ -3,7 +3,7 @@ name = "datacortex-ai"
 version = "0.1.0"
 description = "AI-Orchestrated Unified Data Science Lifecycle Platform for Automated Data Ingestion, Analysis, Modeling, and Reporting"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.9"
 license = { text = "Proprietary" }
 authors = [{ name = "DatacortexAI Team" }]
 

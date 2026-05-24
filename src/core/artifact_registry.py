@@ -13,7 +13,7 @@ import time
 import json
 import logging
 from dataclasses import dataclass, field, asdict
-from typing import Optional, Any
+from typing import Optional, Any, Union
 from enum import Enum
 
 logger = logging.getLogger(__name__)
@@ -116,8 +116,8 @@ class ArtifactRegistry:
 
     def register(
         self,
-        phase: Phase | str,
-        artifact_type: ArtifactType | str,
+        phase: Union[Phase, str],
+        artifact_type: Union[ArtifactType, str],
         data: Any,
         metadata: Optional[dict] = None,
     ) -> Artifact:
@@ -184,7 +184,7 @@ class ArtifactRegistry:
 
     def get_context_for_phase(
         self,
-        target_phase: Phase | str,
+        target_phase: Union[Phase, str],
         max_context_chars: int = 6000,
     ) -> str:
         """
