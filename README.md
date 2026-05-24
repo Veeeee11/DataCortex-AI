@@ -95,8 +95,4 @@ python -m src.api.gateway
 - **Dynamic Tool Synthesis**: Runtime generation of specialized processing tools.
 - **Private Cloud Deployment**: One-click deployment to enterprise VPCs.
 
----
 
-## 📄 License
-Released under the [MIT License](LICENSE). 
-Created by [Pratik Shah](https://github.com/PratikCreates).
